@@ -5,8 +5,9 @@
 
 ***
 
-## JavaScript
+## [[JavaScript|JavaScript]]
 
-## CSS
+## [[CSS|CSS]]
 
-## FAQ
+## [[FAQ|FAQ]]
+

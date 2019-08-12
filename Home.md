@@ -49,11 +49,3 @@ Each template has its own folder with template specific assets.
 ## [[CSS|CSS]]
 
 ## [[FAQ|FAQ]]
-
-### Q: Will I be able to edit HTML of 3rd generation templates?
-
-**A:** No, not now nor in future. For more experienced users we are working
-on brand new templating engine, where it will be possible.
-
-More  [[FAQ|FAQ]]
-

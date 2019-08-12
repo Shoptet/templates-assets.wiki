@@ -1,9 +1,5 @@
 # About [Shoptet](https://www.shoptet.cz/) templates assets
 
-**Under construction...**
-
-![Under construction](https://www.bapl.org/wp-content/uploads/2019/02/old-under-construction-gif.gif)
-
 This repository contains all CSS and JavaScript assets used in
 [Shoptet](https://www.shoptet.cz/) 3rd generation templates.
 
@@ -50,18 +46,7 @@ Each template has its own folder with template specific assets.
 
 ## [[JavaScript|JavaScript]]
 
-All javascript for 3rd generation is shared. For historical reasons (and for reasons
-you cannot see "from the outside"), there are two locations of JavaScript files -
-`00/js` and `libs`.
-
-More about [[JavaScript|JavaScript]]
-
 ## [[CSS|CSS]]
-
-Our goal is to have as much as possible of components shared between templates
-and use LESS variables at max.
-
-More about [[CSS|CSS]]
 
 ## [[FAQ|FAQ]]
 

@@ -31,7 +31,7 @@ templates. Files included from current template folder (`modules/*`) are
 template specific.
 
 Techno template (07) was created as first of these templates, so all files
-are used from root folder `00`. All other templates contains sme specific
+are used from root folder `00`. All other templates contains some specific
 files.
 
 ### `project.less`
@@ -39,11 +39,8 @@ files.
 these things are originally set in admin. Points in `main.less` section
 above applies also for `project.less`.
 
-### `font-shoptet.less`
+### `modules/font-shoptet.less`
 This file is used for setting up icon font.
-In te upper part, the `font-face` itself is declared.
+In the upper part, the `font-face` itself is declared.
 Then the `/00/css/modules/components/icons` file in which CSS for icons
 is declared and classes are set up. 
-
-### `print.less`
-`print.less` provides some basic print styles.

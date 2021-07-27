@@ -16,7 +16,7 @@ Currently there are five public templates of 3rd generation, see list below.
     "09": {
     "name": "Tango",
     "url": "https://tango.shoptet.cz/"
-    }
+    },
     "10": {
     "name": "Waltz",
     "url": "https://waltz.shoptet.cz/"

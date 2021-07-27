@@ -5,7 +5,7 @@ This repository contains all CSS and JavaScript assets used in
 
 ## 3rd generation of templates
 
-Currently there are five public templates of 3rd generation, see list below.
+Currently there are six public templates of 3rd generation, see list below.
 
 ```=json
 {
